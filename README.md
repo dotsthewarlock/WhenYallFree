@@ -6,7 +6,7 @@ A proposed privacy-conscious contact-card utility for private QR-mediated initia
 
 ## Research
 
-- [Project Viability Assessment V3.2 (interactive HTML source)](research/viability/index.html): decision-first assessment of overall project viability, independent use cases, comparative utility, adoption, supporting feasibility, sustainability and safeguards. R01–R19 consolidated as supporting research; 60 preserved and 22 newly checked documentary references, four unchanged models. D7 remains prospective.
+- [Project Viability Assessment V3.2 (interactive HTML source)](research/viability/index.html): decision-first assessment of overall project viability, independent use cases, comparative utility, adoption, supporting feasibility, sustainability and safeguards. R01–R19 consolidated as supporting research; 60 preserved and 25 added documentary references (retrieval limitations annotated), four unchanged models. D7 remains prospective.
 - [Protected V3.1](https://github.com/dotsthewarlock/WhenYallFree/blob/1a80dfe90cd82a35149dc9dc72275e54f51afdf2/research/viability/index.html): contact-first hierarchy; blob `4fb8a69d0dfb0f4533119fc8c3a6e27bab0de8ea`.
 - [Protected V3.0](https://github.com/dotsthewarlock/WhenYallFree/blob/cbd30b6782d088df11985cd0f4ab9ecc17198fbf/research/viability/index.html): paired narrative, 60 references and four models; blob `76ec887a5e4ebebdfcf58e211cc177f8938cc7c4`.
 - [Protected V2.0](https://github.com/dotsthewarlock/WhenYallFree/blob/27c4a1ad5107d76e1b18be520f793a6b7d2635af/research/viability/index.html): event-first narrative, original three models and historical evidence; blob `150f2facaf1abd58039be4eed4f1e2659f6ea01a`.
